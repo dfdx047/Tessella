@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 DFD (dfdx047)
+
 // The helper an archive's ProcessBuilder runs instead of an ARMv7 program the
 // phone cannot exec (no AArch32): a Go or chess engine, a puzzle generator.
 // It is packaged as lib/arm64-v8a/libtessella_exec.so because the installer

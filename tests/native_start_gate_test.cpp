@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 DFD (dfdx047)
+
 // Contract tests for PatchNativeStartGateAt in dynamic_loader.cpp.
 // Exercises synthetic ARM32 Gameloft nativeStart gates mapped in GuestArena
 // and verifies opcode patching, LicenseCheck GOT seeding, and export filtering.

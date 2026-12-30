@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 DFD (dfdx047)
+
 // The NDK media and camera APIs (libmediandk, libcamera2ndk).
 //
 // The guest's shim libraries export the platform's API-24 surface, and a call

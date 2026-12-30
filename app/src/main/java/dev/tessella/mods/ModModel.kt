@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 DFD (dfdx047)
+
 package dev.tessella.mods
 
 /** Um patch binário já resolvido (bytes decodificados). */

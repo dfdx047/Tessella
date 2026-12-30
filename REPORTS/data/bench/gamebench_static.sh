@@ -1,4 +1,7 @@
 #!/bin/sh
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 DFD (dfdx047)
+
 # Abre cada jogo no Tessella (debug) por $2 s no modo $1 e registra tela + crash.
 A=${ADB_SERIAL:?defina ADB_SERIAL}; P=dev.dfd.tessella.debug; MODE=${1:-dynamic_jit}; WAIT=${2:-60}; OUT=$(dirname "$0")/static; mkdir -p "$OUT"
 shift 2

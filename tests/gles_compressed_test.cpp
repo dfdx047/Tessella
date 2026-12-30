@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 DFD (dfdx047)
+
 // Verifies software S3TC (DXT1/DXT3/DXT5) and ETC1 texture decoding alongside
 // live GLES 1.1 HLE dispatch (glCompressedTexImage2D -> libGLESv1_CM glTexImage2D
 // + glGetError) against the device EGL/GLES1 driver in a pbuffer context.

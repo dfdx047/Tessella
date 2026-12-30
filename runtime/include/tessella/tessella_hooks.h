@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 DFD (dfdx047)
+
 // Tessella: hooks de função por plugins nativos ARM64 (API pública em
 // include/tessella/tessella_plugin.h).
 #pragma once

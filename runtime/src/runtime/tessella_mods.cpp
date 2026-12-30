@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 DFD (dfdx047)
+
 // Tessella — overlay de arquivos e patches binários. Ver tessella_mods.h.
 
 #include "tessella/tessella_mods.h"

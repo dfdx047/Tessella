@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 DFD (dfdx047)
+
 package dev.tessella.inspector
 
 /** Buffer little-endian crescente, só para montar arquivos de teste. */

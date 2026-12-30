@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 DFD (dfdx047)
+
 // Checks guest read probes and StageClientIndices against repeated SIGSEGV
 // faults on PROT_NONE host pages: sigsetjmp(..., 1) must keep SIGSEGV unblocked
 // across consecutive faults, and StageClientIndices must drop the draw while

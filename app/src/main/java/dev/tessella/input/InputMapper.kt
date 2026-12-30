@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 DFD (dfdx047)
+
 package dev.tessella.input
 
 /** Leitura bruta dos eixos de um controle (analógicos -1..1, gatilhos 0..1). */

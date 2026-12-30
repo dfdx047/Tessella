@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 DFD (dfdx047)
+
 #include "tessella/legacy_font_compat.h"
 
 #include <algorithm>

@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 DFD (dfdx047)
+
 /*
  * Plugin de exemplo do Tessella: intercepta mono_runtime_invoke (libmono.so de
  * jogos Unity antigos) sem mudar o comportamento. Conta entradas (on_enter) e

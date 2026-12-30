@@ -1,4 +1,7 @@
 #!/bin/sh
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 DFD (dfdx047)
+
 # Mede os papéis de parede animados na biblioteca do Tessella (debug), 10 s cada.
 A=${ADB_SERIAL:?defina ADB_SERIAL}; P=dev.dfd.tessella.debug
 for W in TESSELLA_LATTICE HYPERBOLIC_GRID VORONOI_PRISM ORBITAL_MONOLITH SYNTH_HORIZON; do

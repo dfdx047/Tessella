@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 DFD (dfdx047)
+
 package dev.tessella.inspector
 
 /** Programas sintéticos compartilhados pelos testes. Endereços escolhidos à mão. */
