@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 DFD (dfdx047)
+
 // Tessella — ajustes por jogo lidos pelo HLE (destravar FPS, e próximos).
 // Valores do processo inteiro: um processo hospeda um jogo por vez, e cada
 // um é gravado pelo lado Java antes de o jogo começar.

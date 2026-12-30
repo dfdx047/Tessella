@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 DFD (dfdx047)
+
 // Contract tests for legacy FreeType font compatibility in tessella::font_compat.
 // Exercises real SFNT binary header/table parsing on synthetic font fixtures and
 // on-device /system/fonts/, verifying VF detection, static TTF fallback

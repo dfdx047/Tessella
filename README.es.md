@@ -183,6 +183,16 @@ Creado y mantenido por **DFD (`dfdx047`)**.
 
 ---
 
+## Cómo dar crédito
+
+Si haces fork, redistribuyes o reutilizas código de Tessella, conserva los archivos [LICENSE](LICENSE) y [NOTICE](NOTICE) intactos y acredita a:
+
+- **DFD (dfdx047)** — [https://github.com/dfdx047/Tessella](https://github.com/dfdx047/Tessella)
+
+Conserva también los avisos originales de copyright y atribución de **Armbat** (dima-xd), **Dynarmic** (merryhime) y todos los componentes de terceros listados en [NOTICE](NOTICE).
+
+---
+
 ## Licencia y Créditos
 
 Tessella se distribuye bajo la **Licencia Apache, Versión 2.0**. Consulta [LICENSE](LICENSE) y [NOTICE](NOTICE) para ver los términos completos y atribuciones de terceros.

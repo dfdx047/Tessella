@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 DFD (dfdx047)
+
 """Generates the official Tessella banner SVG (1600x450) matching the app's Liquid Glass & tessellation identity."""
 import math
 import os

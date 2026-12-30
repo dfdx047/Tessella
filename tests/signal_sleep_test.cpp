@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 DFD (dfdx047)
+
 // Contract test for Block 1:
 // 1. Asynchronous guest signal delivery to a sleeping/blocked guest thread
 //    (Boehm GC / libmono stop-the-world pattern over long nanosleep).

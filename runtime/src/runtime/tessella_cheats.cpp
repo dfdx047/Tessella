@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 DFD (dfdx047)
+
 // Tessella — cheats. Ver tessella_cheats.h.
 #include "tessella/tessella_cheats.h"
 

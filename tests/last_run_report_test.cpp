@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 DFD (dfdx047)
+
 // Native contract test for Block 3: Last Run Report async-signal-safe formatting
 // and file persistence without heap allocations inside the signal path.
 #include <csignal>

@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 DFD (dfdx047)
+
 # Compila o plugin de exemplo para arm64-v8a com o NDK.
 # Uso: ANDROID_NDK=<ndk> ./build.sh [saida.so]
 set -euo pipefail

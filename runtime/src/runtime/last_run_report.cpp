@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 DFD (dfdx047)
+
 // Tessella — Last Run Report implementation (Clean-Room).
 #include "tessella/last_run_report.h"
 

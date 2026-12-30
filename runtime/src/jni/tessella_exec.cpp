@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 DFD (dfdx047)
+
 // The emulator side of libtessella_exec.so (src/exec/exec_main.c): runs one
 // ARMv7 program in a container of its own and exits with its status.
 //

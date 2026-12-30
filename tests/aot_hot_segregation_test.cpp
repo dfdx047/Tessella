@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 DFD (dfdx047)
+
 // Native contract test for Block 5: per-thread .hot profile segregation
 // (UnityMain vs __MONO__ isolation, 0 overhead on audio threads, default DynamicJit,
 // precompiled exclusion, and TSHP v2 disk round-trip).

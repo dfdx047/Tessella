@@ -144,7 +144,7 @@
     <string name="ui_setup_again_desc">Idioma, aparência, motor, armazenamento e controle</string>
     <string name="ui_about_version">Versão %1$s</string>
     <string name="ui_about_version_code">Versão %1$s (build %2$d)</string>
-    <string name="ui_about_author">Criado por DFD / dfdx047</string>
+    <string name="ui_about_author">Criado por DFD (dfdx047)</string>
     <string name="ui_about_description">Roda jogos Android ARM 32-bit em aparelhos 64-bit, com tradução dinâmica e antecipada.</string>
     <string name="ui_about_links">Comunidade e Links</string>
     <string name="ui_about_youtube_title">YouTube</string>

@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 DFD (dfdx047)
+
 // Native contract test for Block 4: In-Game Memory Scanner & Editor over GuestArena.
 // Validates exact search (Int32, Int16, Float), refinement (Increased/Changed/Unchanged/Decreased),
 // ReadAddresses, Write, Freeze/UnfreezeAll, and SIGSEGV safety against PROT_NONE / unmapped pages.

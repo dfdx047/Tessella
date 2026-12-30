@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 DFD (dfdx047)
+
 // Tessella — cheats: busca, edição e congelamento de valores na memória do
 // jogo (arena do guest de 32 bits). Só para jogos offline de um jogador: a
 // memória é a do processo local, nada sai do aparelho.

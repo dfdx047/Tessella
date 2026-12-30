@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 DFD (dfdx047)
+
 // Tessella — Last Run Report (Clean-Room).
 // Lightweight per-session recorder for the `:guest` process that persists
 // `last_run_report.json` both on normal/Java-exception exit and directly from
